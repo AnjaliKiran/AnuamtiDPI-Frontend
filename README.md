@@ -1,4 +1,4 @@
-# Anumati DPI
+# Anuamti DPI
 
 A responsive React implementation of the frontend assignment. It uses mock locker resources and consent metadata, with workflow state saved in browser local storage.
 

@@ -22,7 +22,7 @@ export default function App() {
       <SafeAreaView style={styles.safe}>
         <StatusBar barStyle="dark-content" />
         <ScrollView contentContainerStyle={styles.screen}>
-          <Text style={styles.brand}>AnumatiDPI</Text>
+          <Text style={styles.brand}>AnuamtiDPI</Text>
           <View style={styles.hero}>
             <Text style={styles.context}>CA-1042 · GUEST REVIEW</Text>
             <Text accessibilityRole="header" style={styles.title}>Consent artefact</Text>

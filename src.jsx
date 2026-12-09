@@ -3,11 +3,13 @@ import { createRoot } from 'react-dom/client'
 import { consent, connectionReducer, initialState, obligations, parties } from './model.js'
 import './style.css'
 
-const storageKey = 'anumati-dpi-connection-v1'
+const storageKey = 'anuamti-dpi-connection-v1'
+// Preserve saved connections under the previous spelling.
+const previousStorageKey = 'anumati-dpi-connection-v1'
 
 function restoreConnection() {
   try {
-    return JSON.parse(localStorage.getItem(storageKey)) ?? initialState
+    return JSON.parse(localStorage.getItem(storageKey) ?? localStorage.getItem(previousStorageKey)) ?? initialState
   } catch {
     return initialState
   }
@@ -115,7 +117,7 @@ function App() {
     <>
       <header className="topbar">
         <div className="top-inner">
-          <div className="brand"><span className="brand-icon" aria-hidden="true">◈</span>Anumati<span>DPI</span></div>
+          <div className="brand"><span className="brand-icon" aria-hidden="true">◈</span>Anuamti<span>DPI</span></div>
           <div className="switch" role="group" aria-label="View as">
             {Object.keys(parties).map((item) => (
               <button key={item} aria-pressed={role === item} onClick={() => { setRole(item); setNotice('') }}>{item} view</button>
