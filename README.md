@@ -24,4 +24,14 @@ To repeat the demo, clear the site's local storage or open it in a fresh private
 
 ## Walkthrough
 
-[Watch the screen recording](demo/walkthrough.webm).
+[Watch the screen recording](demo/consent-workflow.webm).
+
+## Expo bonus
+
+The mobile project implements the consent artefact review screen with mock terms and an approve or reject decision.
+
+```sh
+cd mobile
+npm install
+npm start
+```
